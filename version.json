@@ -1,10 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "2.7",
-  "apk": "Zuruf-2.7.apk",
-  "sha256": "3fe9acf6063b35c5f907f0a2868966b3403653c35452937136770b874e155d37",
+  "versionCode": 27,
+  "versionName": "2.8",
+  "apk": "Zuruf-2.8.apk",
+  "sha256": "153f91970fd52bc0b0e68388eca32b978e5bfa1a84f31ed7717fdc59c5423f74",
   "neu": [
-    "Der Aktualisieren-Knopf funktioniert.",
-    "Die App ist kleiner und innen aufgeräumt."
+    "„Lautstärke 10 Prozent“ macht wirklich 10 Prozent.",
+    "Gebetszeiten: „Wann ist Iftar?“, „Gebetszeiten für morgen“.",
+    "Türkische Künstler werden besser verstanden. „Auf Türkisch“ hört einen Satz lang türkisch zu.",
+    "„Mach den Wecker aus“, „Letzte Nachricht von …“ und „Geh in den Chat mit …“."
   ]
 }
