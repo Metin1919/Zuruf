@@ -1,12 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "2.8",
-  "apk": "Zuruf-2.8.apk",
-  "sha256": "153f91970fd52bc0b0e68388eca32b978e5bfa1a84f31ed7717fdc59c5423f74",
+  "versionCode": 28,
+  "versionName": "3.0",
+  "apk": "Zuruf-3.0.apk",
+  "sha256": "5908d12ddf43ccf715638e235dac00d12df46b4a63cde1ad1a92b514e29c8a51",
   "neu": [
-    "„Lautstärke 10 Prozent“ macht wirklich 10 Prozent.",
-    "Gebetszeiten: „Wann ist Iftar?“, „Gebetszeiten für morgen“.",
-    "Türkische Künstler werden besser verstanden. „Auf Türkisch“ hört einen Satz lang türkisch zu.",
-    "„Mach den Wecker aus“, „Letzte Nachricht von …“ und „Geh in den Chat mit …“."
+    "Zuruf steuert dein Handy: „Tippe auf Suchen“, „Scroll runter“, „Geh zurück“, „Schreib hier …“.",
+    "„Nummern“ gibt allem Antippbaren eine Zahl. Sag dann zum Beispiel „7“.",
+    "Mehrere Schritte in einem Satz: „Öffne YouTube und such nach Haftbefehl“.",
+    "„Was steht da?“ liest den Bildschirm vor.",
+    "Zuruf hört weiter zu, bis du „Fertig“ sagst oder still bist.",
+    "Vor Senden, Anrufen, Kaufen und Löschen fragt Zuruf nach. Banken und Passwörter bleiben tabu."
   ]
 }
