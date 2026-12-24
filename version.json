@@ -1,14 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "3.1",
-  "apk": "Zuruf-3.1.apk",
-  "sha256": "20e15332cd19081ddc1f445c04e352daecd34136feec5b89f4a97a16d8db4a16",
+  "versionCode": 30,
+  "versionName": "3.2",
+  "apk": "Zuruf-3.2.apk",
+  "sha256": "99e68bf09cf9b6c88dd766c5c2117f749287fc88bf2f10c456c0a4cb94a85141",
   "neu": [
-    "Zuruf versteht jetzt, was du meinst. Sag es einfach so, wie du redest.",
-    "Dafür läuft ein kleines Sprachmodell nur auf deinem Handy. Nichts davon geht ins Internet.",
-    "Ist Zuruf unsicher, fragt es „Meintest du …?“ und merkt sich dein Ja.",
-    "Anrufe und Nachrichten macht es nach einer Vermutung nie ohne dein Ja.",
-    "Termine auch für Wochentage: „Hab ich am Freitag was vor?“",
-    "Der Download ist größer als sonst, etwa 15 MB."
+    "Zuruf sieht neu aus: eine ruhige dunkle Fläche, die von unten aufgeht. Die App dahinter bleibt zu sehen.",
+    "Beim Zuhören bewegt sich eine feine Linie mit deiner Stimme.",
+    "Rückfragen zeigen Ja und Abbrechen groß nebeneinander.",
+    "Einrichten ist aufgeräumt: sechs Zeilen, alles Weitere dahinter.",
+    "Der Download ist etwa 15 MB groß."
   ]
 }
