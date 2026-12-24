@@ -1,14 +1,14 @@
 {
-  "versionCode": 28,
-  "versionName": "3.0",
-  "apk": "Zuruf-3.0.apk",
-  "sha256": "5908d12ddf43ccf715638e235dac00d12df46b4a63cde1ad1a92b514e29c8a51",
+  "versionCode": 29,
+  "versionName": "3.1",
+  "apk": "Zuruf-3.1.apk",
+  "sha256": "20e15332cd19081ddc1f445c04e352daecd34136feec5b89f4a97a16d8db4a16",
   "neu": [
-    "Zuruf steuert dein Handy: „Tippe auf Suchen“, „Scroll runter“, „Geh zurück“, „Schreib hier …“.",
-    "„Nummern“ gibt allem Antippbaren eine Zahl. Sag dann zum Beispiel „7“.",
-    "Mehrere Schritte in einem Satz: „Öffne YouTube und such nach Haftbefehl“.",
-    "„Was steht da?“ liest den Bildschirm vor.",
-    "Zuruf hört weiter zu, bis du „Fertig“ sagst oder still bist.",
-    "Vor Senden, Anrufen, Kaufen und Löschen fragt Zuruf nach. Banken und Passwörter bleiben tabu."
+    "Zuruf versteht jetzt, was du meinst. Sag es einfach so, wie du redest.",
+    "Dafür läuft ein kleines Sprachmodell nur auf deinem Handy. Nichts davon geht ins Internet.",
+    "Ist Zuruf unsicher, fragt es „Meintest du …?“ und merkt sich dein Ja.",
+    "Anrufe und Nachrichten macht es nach einer Vermutung nie ohne dein Ja.",
+    "Termine auch für Wochentage: „Hab ich am Freitag was vor?“",
+    "Der Download ist größer als sonst, etwa 15 MB."
   ]
 }
